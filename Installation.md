@@ -1,6 +1,3 @@
-Here's a draft for the **Installation Guide** based on the current README, providing step-by-step instructions on setting up **Hunt-AI**.
-
-```markdown
 # 🛠️ Installation Guide for Hunt-AI
 
 Welcome to the **Hunt-AI** installation guide! Follow these steps to set up **Hunt-AI** on your local machine and start threat hunting efficiently.
