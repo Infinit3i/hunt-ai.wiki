@@ -1,6 +1,3 @@
-Here is a draft for the **Usage Guide** for **Hunt-AI**. This guide will help users understand how to use the system effectively after installation.
-
-```markdown
 # 🧑‍💻 Usage Guide for Hunt-AI
 
 Welcome to the **Hunt-AI Usage Guide**! Now that you have **Hunt-AI** up and running, this guide will walk you through how to effectively use the platform for your threat-hunting tasks.
