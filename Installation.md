@@ -103,8 +103,3 @@ If you run into issues, here are some common troubleshooting steps:
 Want to contribute to **Hunt-AI**? Check out our [[Contributing Guide](https://chatgpt.com/g/g-p-676df739f3a481919e80150b2e225ae1-hunt-ai/c/Contributing)](Contributing) to get started!
 
 ---
-
-## License
-
-Hunt-AI is licensed under the [[MIT License](https://chatgpt.com/g/g-p-676df739f3a481919e80150b2e225ae1-hunt-ai/c/LICENSE)](LICENSE).
-```
